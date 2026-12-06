@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+dist/
+artifacts/
+*.user
+# Temporary files of interrupted writes (tools/ttu_text.py writes <file>.tmp, then renames it)
+*.tmp
+.vs/
+.idea/
+
+# Downloaded third-party binaries (fetched by tools/fetch-deps.ps1)
+third_party/*
+!third_party/README.md
+
+# Working files that contain the game's original (English) text.
+# They are generated locally from your own game install and must never be committed.
+work/
+
+# Python
+__pycache__/
+.venv/
+*.pyc

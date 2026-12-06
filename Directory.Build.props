@@ -1,0 +1,26 @@
+<Project>
+  <!--
+    Shared build settings.
+    GameDir must point to your own Steam install of "Terrors to Unveil - Day Off".
+    The plugin compiles against the game's Unity assemblies, which are NOT part of this repository.
+    Override on the command line if needed:  dotnet build -p:GameDir="D:\SteamLibrary\steamapps\common\Terrors to Unveil - Day Off"
+  -->
+  <PropertyGroup>
+    <GameDir Condition="'$(GameDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Terrors to Unveil - Day Off</GameDir>
+    <GameManaged>$(GameDir)\Terrors to Unveil - Day Off_Data\Managed</GameManaged>
+    <BepInExCore>$(MSBuildThisFileDirectory)third_party\bepinex\files\BepInEx\core</BepInExCore>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <Deterministic>true</Deterministic>
+    <PatchVersion>1.0.0</PatchVersion>
+    <!-- GitHub page of this project; shown in the README of the distribution zip. -->
+    <RepositoryUrl>https://github.com/utausnskareshi/terrorstounveildayoff-japanese-mod</RepositoryUrl>
+    <!-- Shown in the file properties of the plugin and the patcher (the same holder as in LICENSE). -->
+    <Authors>歌うＬＩＮＥ彼氏</Authors>
+    <Company>歌うＬＩＮＥ彼氏</Company>
+    <Copyright>Copyright (c) 2026 歌うＬＩＮＥ彼氏</Copyright>
+    <!-- The .NET SDK adds the Git commit ID to the informational version ("1.0.0+<commit>") when it builds in a Git
+         checkout: leave it out, so that the same sources give the same files wherever they are built. -->
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+  </PropertyGroup>
+</Project>

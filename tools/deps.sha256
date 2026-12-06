@@ -1,0 +1,12 @@
+dff723ba59d57d136764a04b9b2d03205544f7cd785a711442d6d2d085ac5073  font/NotoSansJP-Regular.otf  https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/JP/NotoSansJP-Regular.otf
+6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2  font/LICENSE-NotoSansJP.txt  https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/LICENSE
+e6e534ef6f4347b6449407ee046a3d09cb0174c6f688c996ad0bed94b74b3933  licenses/BepInEx-LICENSE.txt  https://raw.githubusercontent.com/BepInEx/BepInEx/v5.4.23.6/LICENSE
+20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331  licenses/UnityDoorstop-LICENSE.txt  https://raw.githubusercontent.com/NeighTools/UnityDoorstop/v4.6.0/LICENSE
+7e54ab4766ef78637a05fb3454663a66de6bb960dbd4c7088890ed76b0844f36  licenses/HarmonyX-LICENSE.txt  https://raw.githubusercontent.com/BepInEx/HarmonyX/v2.9.0/LICENSE
+0b64833222e3c6a426ad29362d26334619fe02eaf2b89ea9c37805521896c920  licenses/MonoMod-LICENSE.txt  https://raw.githubusercontent.com/MonoMod/MonoMod/v22.01.29.01/LICENSE
+13d58ecbed676511c0c4c4009bff107025e50007ff5e7901dc562700ec62509e  licenses/Mono.Cecil-LICENSE.txt  https://raw.githubusercontent.com/jbevain/cecil/0.10.4/LICENSE.txt
+cfc21f5e8bd655ae997eec916138b707b1d290b83272c02a95c9f821b8c87310  licenses/dotnet-runtime-LICENSE.txt  https://raw.githubusercontent.com/dotnet/runtime/v10.0.0/LICENSE.TXT
+66f1d4e44973185519bb4aa8a9718eb22fc7af2cc532e3ae9cfc4c127ee7fc54  licenses/dotnet-runtime-THIRD-PARTY-NOTICES.txt  https://raw.githubusercontent.com/dotnet/runtime/v10.0.0/THIRD-PARTY-NOTICES.TXT
+ae48df11a335dc1a615f4f938b69cba73bcf4485c4f97af49b38efb0f216353b  licenses/dotnet-winforms-LICENSE.txt  https://raw.githubusercontent.com/dotnet/winforms/v10.0.0/LICENSE.TXT
+5a412b38efae0b162dc0893b319023f4cd14a8985a0f9f9ae01ac052b37a36eb  licenses/dotnet-winforms-THIRD-PARTY-NOTICES.txt  https://raw.githubusercontent.com/dotnet/winforms/v10.0.0/THIRD-PARTY-NOTICES.TXT
+95a3d62f5cb2fc792f1dfc61e6b09f78e685e0966401e6f9e6fa58540249e0ea  source/UnityDoorstop-4.6.0-source.zip  https://github.com/NeighTools/UnityDoorstop/archive/refs/tags/v4.6.0.zip

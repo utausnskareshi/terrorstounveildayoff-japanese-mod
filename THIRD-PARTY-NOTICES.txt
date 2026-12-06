@@ -1,0 +1,79 @@
+THIRD-PARTY NOTICES / 同梱している第三者ソフトウェア
+======================================================
+
+「Terrors to Unveil - Day Off 日本語化パッチ（非公式）」の配布物には、以下の第三者ソフトウェアが
+含まれています。各ライセンスの全文は licenses フォルダーにあります（同じ MIT ライセンス文を使うものは、
+著作権表示だけをこのファイルに記載しています）。
+LGPL 2.1 の UnityDoorstop（winhttp.dll）は、ソースコード一式も licenses フォルダーに同梱しています
+（UnityDoorstop-4.6.0-source.zip）。
+ゲーム本体のファイル（実行ファイル、Unity のアセンブリ、アセット、原文テキスト）は一切含まれていません。
+
+The distribution of this unofficial Japanese patch contains the third-party software listed below.
+The full license texts are in the "licenses" folder (where software uses the same MIT license text, only
+its copyright notice is given in this file). The complete source code of UnityDoorstop (winhttp.dll,
+LGPL 2.1) is in the "licenses" folder as well (UnityDoorstop-4.6.0-source.zip). No files of the game itself
+(executables, Unity assemblies, assets or original text) are included.
+
+
+1. BepInEx 5.4.23.6
+   Files (installed into the game folder):
+     BepInEx\core\BepInEx.dll, BepInEx.Preloader.dll, doorstop_config.ini
+   Copyright (c) 2018 Bepis
+   License: MIT  (licenses\BepInEx-LICENSE.txt)
+   Source:  https://github.com/BepInEx/BepInEx/tree/v5.4.23.6
+   Items 1 to 6 are unmodified files from the official release BepInEx_win_x64_5.4.23.6.zip.
+
+2. BepInEx.Harmony (part of the BepInEx release)
+   Files (installed into the game folder): BepInEx\core\BepInEx.Harmony.dll, HarmonyXInterop.dll, 0Harmony20.dll
+   Copyright (c) 2019 Bepis  (as in BepInEx.Harmony.dll)
+   License: MIT  (the same text as licenses\BepInEx-LICENSE.txt, with the copyright notice above)
+   Source:  https://github.com/BepInEx/BepInEx.Harmony/tree/d4cdcb4cdeac14a0b77012165f5f5a9f5032a9fa
+   0Harmony20.dll may contain code derived from Harmony (MIT, Copyright (c) 2017 Andreas Pardeike; see item 4).
+
+3. UnityDoorstop 4.6.0 (part of the BepInEx release)
+   Files (installed into the game folder): winhttp.dll, .doorstop_version
+   Copyright (c) NeighTools and contributors
+   License: GNU Lesser General Public License v2.1  (licenses\UnityDoorstop-LICENSE.txt)
+   Source:  licenses\UnityDoorstop-4.6.0-source.zip
+            (the archive of https://github.com/NeighTools/UnityDoorstop/tree/v4.6.0,
+             commit 1c3ece1f1e6c20f4aa74d5402baabf8a0098d282)
+   The library is used unmodified, and the archive above is its complete corresponding source code;
+   winhttp.dll can be replaced with your own build of that source.
+
+4. HarmonyX 2.9.0
+   File (installed into the game folder): BepInEx\core\0Harmony.dll
+   Copyright (c) 2020 BepInEx
+   License: MIT  (licenses\HarmonyX-LICENSE.txt)
+   Source:  https://github.com/BepInEx/HarmonyX/tree/v2.9.0
+   HarmonyX is based on Harmony:
+     Copyright (c) 2017 Andreas Pardeike
+     License: MIT  (the same text as licenses\HarmonyX-LICENSE.txt, with the copyright notice above)
+     Source:  https://github.com/pardeike/Harmony
+
+5. MonoMod 22.01.29.01
+   Files (installed into the game folder): BepInEx\core\MonoMod.Utils.dll, MonoMod.RuntimeDetour.dll
+   Copyright (c) 2015 - 2020 0x0ade
+   License: MIT  (licenses\MonoMod-LICENSE.txt)
+   Source:  https://github.com/MonoMod/MonoMod/tree/v22.01.29.01
+
+6. Mono.Cecil 0.10.4
+   Files (installed into the game folder): BepInEx\core\Mono.Cecil.dll, Mono.Cecil.Mdb.dll, Mono.Cecil.Pdb.dll,
+     Mono.Cecil.Rocks.dll
+   Copyright (c) 2008 - 2015 Jb Evain, Copyright (c) 2008 - 2011 Novell, Inc.
+   License: MIT  (licenses\Mono.Cecil-LICENSE.txt)
+   Source:  https://github.com/jbevain/cecil/tree/0.10.4
+
+7. Noto Sans JP (Noto Sans CJK 2.004, Japanese subset)
+   File (installed into the game folder): BepInEx\plugins\TTU_DayOff_JP\NotoSansJP-Regular.otf
+   (c) 2014-2021 Adobe (http://www.adobe.com/)
+   License: SIL Open Font License 1.1  (licenses\LICENSE-NotoSansJP.txt)
+   Source:  https://github.com/notofonts/noto-cjk/tree/Sans2.004
+   The font file is unmodified.
+
+8. .NET 10 runtime and Windows Forms
+   Contained in TTU_DayOff_JP_Patcher.exe (self-contained, so no .NET installation is needed).
+   Copyright (c) .NET Foundation and Contributors
+   License: MIT  (licenses\dotnet-runtime-LICENSE.txt, licenses\dotnet-winforms-LICENSE.txt)
+   Third-party notices of .NET: licenses\dotnet-runtime-THIRD-PARTY-NOTICES.txt,
+     licenses\dotnet-winforms-THIRD-PARTY-NOTICES.txt
+   Source:  https://github.com/dotnet/runtime, https://github.com/dotnet/winforms

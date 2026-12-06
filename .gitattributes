@@ -1,0 +1,9 @@
+# Fixed line endings: every checkout gives the same bytes, whatever core.autocrlf says
+# (build.ps1 converts the text files it ships to players to CRLF with a BOM itself).
+* text=auto eol=lf
+*.dll binary
+*.exe binary
+*.ico binary
+*.otf binary
+*.png binary
+*.zip binary

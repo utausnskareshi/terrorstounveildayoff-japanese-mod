@@ -1,0 +1,9 @@
+# Python packages for tools/ttu_text.py (text extraction from your own game install)
+#   python -m venv .venv
+#   .venv\Scripts\pip install -r tools\requirements.txt
+# Only "extract" needs them (sheet, apply and check use the standard library only). The packages they depend on are
+# not pinned here and nothing is hash-checked, so pip installs the versions current at that time; they only run on
+# your PC and nothing from them is distributed. To pin everything, generate a list with hashes from a working install
+# (e.g. pip-compile --generate-hashes) and install it with pip install --require-hashes -r <that list>.
+UnityPy==1.25.4
+TypeTreeGeneratorAPI==0.0.10
